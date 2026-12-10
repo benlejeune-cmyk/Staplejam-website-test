@@ -10,3 +10,8 @@ window.addEventListener("scroll", () => {
         navbar.classList.remove("scrolled");
     }
 });
+
+const keyInput = document.getElementById('web3forms-key');
+if (keyInput) {
+  keyInput.value = import.meta.env.VITE_WEB3FORMS_KEY;
+}

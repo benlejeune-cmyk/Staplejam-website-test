@@ -165,7 +165,7 @@ body{
     top: 0;                    
     z-index: 1000;
     background-color: var(--color-main-white);
-    border-bottom: 0px solid var(--color-main-dark);
+    border-bottom: 0px solid #494949;
     transition: border-color 0.2s ease;
 }
 
@@ -478,6 +478,7 @@ body{
     border: none;
     display: flex;
     justify-content: flex-start;
+    resize: none;
 }
 
 .contact_field button{

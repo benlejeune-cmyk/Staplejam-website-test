@@ -143,10 +143,13 @@
 
         <div class="contact_field">
             <p>CONTACT ME</p>
-            <form>
-                <input type="text" class="fname" name="First name" placeholder="Name">
-                <input type="text" class="email" name="E-mail" placeholder="E-mail adress">
-                <input type="text" class="subject" name="subject" placeholder="Subject">
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact_form">
+                <!--<input type="hidden" name="access_key" id="web3forms-key">-->
+                <input type="hidden" name="subject" value="Nieuwe aanvraag via Staplejam.be">
+
+                <input type="text" class="fname" name="First name" placeholder="Name" required>
+                <input type="text" class="email" name="E-mail" placeholder="E-mail address" required>
+                <input type="text" class="subject" name="subject" placeholder="Subject" required>
                 <textarea class="message_area" name="message" placeholder="Message" rows="5" required></textarea>
                 <button class="submit_button" type="submit" class="submit_btn">Send</button>
             </form>
