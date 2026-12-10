@@ -229,7 +229,7 @@ body{
 */
 
 .hero_banner{
-    background-image: url(/assets/hero_img.png);
+    background-image: url(public/assets/hero_img.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -284,7 +284,25 @@ body{
         background-color: #dfd6d6;
         color: var(--color-main-dark);
     }
+}
 
+.submit_button{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding:0.5rem;
+    cursor: pointer;
+
+    background-color: var(--color-main-dark);
+    color: var(--color-main-white);
+    border-radius: 6px;
+    border: 0px;
+
+    &:hover {
+        background-color:#494949;
+    }
 }
 
 /* 6. Selection
@@ -361,15 +379,15 @@ body{
 }
 
 .blob_singlecam{
-    background-image: url(/assets/Services\ 4.png);
+    background-image: url(public/assets/Services\ 4.png);
 }
 
 .blob_corporate{
-    background-image: url(/assets/Services\ 2.png);
+    background-image: url(public/assets/Services\ 2.png);
 }
 
 .blob_multicam{
-    background-image: url(/assets/Services\ 5.png) ;
+    background-image: url(public/assets/Services\ 5.png) ;
 }
 
 /* 9. Partners
@@ -381,10 +399,10 @@ body{
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 1fr);
     gap: 1rem;
-    margin-top: 3rem;
+    margin-top: 2.5rem;
     margin-left: 10rem;
     margin-right: 10rem;
-    margin-bottom: 20rem;
+    margin-bottom: 15rem;
 }
 
 .partners_image{
@@ -397,11 +415,15 @@ body{
    ======================================================================
 */
 
-.contact_container{
+.contact{
     background-color: #F5F5F5;
     margin: 2rem;
     border-radius: 6px;
     padding: 3rem;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
 }
 
 .contact_logo img{
@@ -420,11 +442,50 @@ body{
     margin-bottom: 0.5rem;
 }
 
-
 .contact_text h3{
     color: var(--color-main-dark);
     font-size: 1.5rem;
     margin-bottom: 1rem;
     font-weight: bold;
+}
+
+.social_media_logo img{
+    margin-right: 0.5rem;
+}
+
+.contact_field form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.contact_field p {
+    margin-top: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.contact_field input,
+.contact_field textarea,
+.contact_field button {
+    width: 20rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-right: 2rem;
+    padding-left: 0.75rem;
+    border-radius: 6px;
+    border: none;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.contact_field button{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.contact_field textarea{
+    height: 10rem;
 }
 
