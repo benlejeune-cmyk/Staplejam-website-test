@@ -229,7 +229,7 @@ body{
 */
 
 .hero_banner{
-    background-image: url(public/assets/hero_img.png);
+    background-image: url(assets/hero_img.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -379,15 +379,15 @@ body{
 }
 
 .blob_singlecam{
-    background-image: url(public/assets/Services\ 4.png);
+    background-image: url(assets/Services\ 4.png);
 }
 
 .blob_corporate{
-    background-image: url(public/assets/Services\ 2.png);
+    background-image: url(assets/Services\ 2.png);
 }
 
 .blob_multicam{
-    background-image: url(public/assets/Services\ 5.png) ;
+    background-image: url(assets/Services\ 5.png) ;
 }
 
 /* 9. Partners
