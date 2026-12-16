@@ -585,6 +585,62 @@ body{
   }
 }
 
+/* 13. FAQ
+   ======================================================================
+*/
 
+.FAQ_section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0rem;
+}
 
+.FAQ_section .selection_title{
+    margin-top: 3rem;;
+    color: var(--color-main-dark);
+}
 
+.accordion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-main-white);
+    color: var(--color-main-dark);
+    cursor: pointer;
+    width: 30rem;
+
+    outline: none;
+    transition: 0.4s;
+
+    border: none;
+    padding: 1rem;
+    background-color: #dfd6d6;
+    margin: 0.1rem;
+
+    &:hover{
+        background-color: #dfd6d6;
+    }
+
+    &focus-visible {
+    outline: 0px solid var(--color-main-dark);
+    outline-offset: 0px;
+    }
+}
+
+.panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 0 18px;
+    display: none;
+    overflow: hidden;
+}
+
+.panel p{
+    padding: 1rem;
+    width: 30rem;
+}

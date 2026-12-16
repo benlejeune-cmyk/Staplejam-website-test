@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="30">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shanti&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="/public/assets/Staplejam_Logo.png">
+    <meta name="Joppe Verbruggen" content="Staplejam">
+    <meta name="description" content="Staplejam — Freelance photo- and videographer">
+
+    <title> Staplejam FAQ </title>
+</head>
+
+<body>
+     <nav class="navbar">
+        <div class="nav_logo"> 
+            <a href="index.html#Home">
+            <img src="assets/Staplejam_Logo_Transparant.png" alt="Staplejam_logo confituur pot" width="40">
+            </a>
+        </div>
+
+        <ul class="nav_links">
+            <li><a href="index.html#Home"> Home</a></li>
+            <li><a href="index.html#Portfolio"> Portfolio</a></li>
+            <li><a href="#index.htmlServices"> Services</a></li>
+            <li><a href="#index.htmlContact"> Contact</a></li>
+        </ul>
+
+        <div class="nav_extra"> 
+            <div class="nav_extra_logo"><a href="index.html#Home"><img src="assets/akar-icons_home-alt1.svg" alt="FAQ Logo" width="23" height= "auto"></a></div>
+            <div class="nav_extra_logo"><a href="#"><img src="assets/GLOBE.svg" alt="Globe Logo" width="20" height= "auto"></a></div>
+        </div>
+   </nav>
+
+   <div class="FAQ_section">
+        <div id="FAQ" class="selection_title">
+            <h2> FAQ </h2>
+        </div>
+
+        <button class="accordion">Waarom zijn flamingo's roze?</button>
+        <div class="panel">
+        <p> Flamingo's worden eigenlijk grijswit geboren. Ze krijgen hun roze kleur door het eten van garnalen en algen die rijk zijn aan carotenoïden (een natuurlijk pigment dat ook in wortels zit).</p>
+        </div>
+
+        <button class="accordion">Waarom ben je 's ochtends langer dan 's avonds?</button>
+        <div class="panel">
+        <p>Overdag drukt de zwaartekracht de kraakbeenschijven tussen je ruggenwervels langzaam een beetje in elkaar. Terwijl je slaapt en plat ligt, ontspant je ruggengraat zich en zuigen de schijven weer vocht op, waardoor je 's ochtends zo'n 1 tot 2 centimeter langer bent.</p>
+        </div>
+
+        <button class="accordion">Waarom hebben spijkerbroeken zo'n klein extra zakje?</button>
+        <div class="panel">
+        <p>Het kleine zakje rechtsvoor in je jeans werd in de 19e eeuw door Levi Strauss ontworpen als horlogezakje. Destijds droegen cowboys en mijnwerkers hun zakhorloge aan een ketting in dit strakke zakje zodat het niet brak tijdens het werk.</p>
+        </div>
+    </div>
+
+    <div id="Contact" class="selection_title"></div>
+
+    <div class="contact">
+        <div class="contact_info">
+            <div class="text_field_area">
+                <div class="contact_text">
+                    <h3>Find me</h3>
+                        <p><a href="mailto: Joppe@staplejam.be">Joppe@staplejam.be</a></p>
+                        <p><a href="tel: +32485887863">+32 485 887 863</a></p>
+                        <p>BE 0784.316.363</p>
+                </div>
+                <div class="social_media_logo">
+                    <a href="https://www.instagram.com/staplejam.be/" target="_blank">
+                        <img src="assets/Vector.svg" alt="Instagram">
+                    </a>
+                    <a href="https://www.linkedin.com/in/joppeverbruggen/" target="_blank">
+                        <img src="assets/Vector-1.svg" alt="Linkedin">
+                    </a>
+                    <a href="https://www.facebook.com/staplejam.be/" target="_blank">
+                        <img src="assets/Facebook.svg" alt="Facebook">
+                    </a>
+                </div>
+            </div>
+            <div class="contact_logo">
+                <img src="assets/Staplejam_Logo 2_transparant.svg" alt="Logo staplejam">
+            </div>
+        </div>
+
+        <div class="contact_field">
+            <p>CONTACT ME</p>
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact_form">
+                <!--<input type="hidden" name="access_key" id="web3forms-key">-->
+                <input type="hidden" name="subject" value="Nieuwe aanvraag via Staplejam.be">
+
+                <input type="text" class="fname" name="First name" placeholder="Name" required>
+                <input type="text" class="email" name="E-mail" placeholder="E-mail address" required>
+                <input type="text" class="subject" name="subject" placeholder="Subject" required>
+                <textarea class="message_area" name="message" placeholder="Message" rows="5" required></textarea>
+                <button class="submit_button" type="submit" class="submit_btn">Send</button>
+            </form>
+        </div>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
