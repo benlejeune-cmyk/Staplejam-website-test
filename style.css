@@ -117,7 +117,7 @@ h2 {
   font-style: italic;
   font-variation-settings: "wdth" 100;
   color: var(--color-main-black);
-  font-size: 1.75rem;
+  font-size: 1.25rem;
   margin-bottom: 1rem;
 }
 
@@ -146,7 +146,7 @@ a{
 */
 
 body{
-    max-width: 1440px;
+    max-width: 100%;
     margin-left: auto;
     margin-right: auto;
     font-family: var(--font-normal);
@@ -160,10 +160,8 @@ body{
 .navbar{
     display: flex;
     justify-content: space-between;
-
     position: sticky;
     top: 0;                    
-    z-index: 1000;
     background-color: var(--color-main-white);
     border-bottom: 0px solid #494949;
     transition: border-color 0.2s ease;
@@ -182,7 +180,7 @@ body{
     list-style-type: none;
     display: flex;
     align-items: center;
-    gap: 5rem;
+    gap: 1rem;
 }
 
 .nav_links a{
@@ -233,7 +231,8 @@ body{
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 40rem;
+    width: 100%;
+    height: auto;
 
     display: flex;
     flex-direction: column;
@@ -246,10 +245,12 @@ body{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    margin-bottom: 10rem;
+    margin-bottom: 3rem;
 }
 
 .hero_text h1{
+    font-size: 3rem;
+    margin-top: 3rem;
     margin-bottom: 1rem;
 }
 
@@ -267,7 +268,7 @@ body{
     align-items: center;
     justify-content: center;
     gap: 0.75rem;
-    padding:0.75rem 1.25rem;
+    padding:0.5rem 1rem;
     cursor: pointer;
 
     background-color: var(--color-main-white);
@@ -275,7 +276,7 @@ body{
     border-radius: 6px;
 
     font-family: var(--font-normal);
-    font-size: 1rem;
+    font-size: 0.75rem;
     text-decoration: none;
 
     transition-duration: 0.3s;
@@ -328,17 +329,17 @@ body{
 }
 
 .portfolio_images{
-    display: grid;
-    grid-template-rows: repeat(2);
-    grid-template-columns: repeat(6, 1fr);
-    column-gap: 1rem;
-    row-gap: 1rem;
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto
 }
 
 .portfolio_images img {
     object-fit: cover;
-    width: 200px; 
-    height: 300px;
+    width: 8rem; 
+    height: 12rem;
+    padding: 0.25rem;
+    scroll-behavior: smooth;
     background-color: var(--color-main-white);
     border-color: var(--color-main-dark);
     border-radius: 1px;
@@ -350,14 +351,14 @@ body{
 
 .services{
     display: grid;
-    grid-template-columns: repeat(3, 1fr); 
-    gap: 1rem;                             
-    margin-left: 0.5rem;
-    margin-right: 0.5rem;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 0.5rem;                             
+    margin-left: 1rem;
+    margin-right: 1rem;
 }
 
 .services_blob{
-    height: 300px;
+    height: 200px;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -398,17 +399,17 @@ body{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 1fr);
-    gap: 1rem;
-    margin-top: 2.5rem;
-    margin-left: 10rem;
-    margin-right: 10rem;
-    margin-bottom: 10rem;
 }
 
 .partners_image{
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-evenly;
+}
+
+.partners_image img{
+    width: 5rem;
+    height: auto;
 }
 
 /* 10. Form & contact
@@ -419,17 +420,21 @@ body{
     background-color: #F5F5F5;
     margin: 2rem;
     border-radius: 6px;
-    padding: 3rem;
+    padding: 1rem;
 
     display: flex;
+    flex-direction: column-reverse;
     justify-content: space-between;
     gap: 4rem;
 }
 
 .contact_logo img{
-    width: 5rem;
+    width: 3rem;
     height: auto;
-    margin-bottom: 10rem;
+
+    margin-left: 7rem;
+    margin-top: 5rem;
+
 }
 
 .contact_text p{
@@ -449,8 +454,14 @@ body{
     font-weight: bold;
 }
 
+.social_media_logo{
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
 .social_media_logo img{
-    margin-right: 0.5rem;
+    margin-right: 0.25rem;
 }
 
 .contact_field form {
@@ -466,14 +477,19 @@ body{
     margin-bottom: 1rem;
 }
 
+.text_field_area{
+    display: flex;
+    flex-direction: column;
+}
+
 .contact_field input,
 .contact_field textarea,
 .contact_field button {
-    width: 20rem;
+    width: 18rem;
     padding-top: 0.5rem;
     padding-bottom: 0.5rem;
-    padding-right: 2rem;
-    padding-left: 0.75rem;
+    padding-right: 3rem;
+    padding-left: 1rem;
     border-radius: 6px;
     border: none;
     display: flex;
@@ -481,12 +497,28 @@ body{
     resize: none;
 }
 
-.contact_field button{
-    display: flex;
-    justify-content: flex-start;
-}
-
 .contact_field textarea{
     height: 10rem;
 }
+
+.contact_info{
+    display: flex;
+    flex-direction: row;
+    align-items: space-between;
+}
+
+/* 11. RESPONSIVE TABLET (>768px)
+   ======================================================================
+*/
+
+@media (min-width: 768px) {
+  .container {
+    padding: 1.5rem;
+  }
+}
+
+/* 12. DESKTOP (>1024px)
+   ======================================================================
+*/
+
 
