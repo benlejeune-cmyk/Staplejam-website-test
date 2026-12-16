@@ -177,10 +177,7 @@ body{
 }
 
 .nav_links{
-    list-style-type: none;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
+    display: none;
 }
 
 .nav_links a{
@@ -399,16 +396,19 @@ body{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 1fr);
+    gap: 1rem;
 }
 
 .partners_image{
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: center;
 }
 
 .partners_image img{
-    width: 5rem;
+    width: 0rem;
+    margin-left: 0rem;
+    margin-right: 0rem;
     height: auto;
 }
 
@@ -424,7 +424,8 @@ body{
 
     display: flex;
     flex-direction: column-reverse;
-    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
     gap: 4rem;
 }
 
@@ -434,7 +435,6 @@ body{
 
     margin-left: 7rem;
     margin-top: 5rem;
-
 }
 
 .contact_text p{
@@ -467,9 +467,12 @@ body{
 .contact_field form {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
     justify-content: center;
     gap: 1rem;
+    flex: 1;
+    width: 100%;
+    min-width: 0;
 }
 
 .contact_field p {
@@ -485,7 +488,7 @@ body{
 .contact_field input,
 .contact_field textarea,
 .contact_field button {
-    width: 18rem;
+    max-width: 25rem;
     padding-top: 0.5rem;
     padding-bottom: 0.5rem;
     padding-right: 3rem;
@@ -511,14 +514,77 @@ body{
    ======================================================================
 */
 
+@media (min-width: 500px) {
+    .services{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: auto;  
+    gap: 1rem;  
+    }
+
+    .partners_image img{
+    width: 7rem;
+    height: auto;
+    }
+
+    .contact{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 1.5rem;
+    gap: 5rem;
+    }
+
+    .contact_info{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    }
+
+    .contact_logo img{
+    width: 5rem;
+    height: auto;
+
+    margin-left: 0rem;
+    margin-bottom: 9rem;
+    margin-top: 1rem;
+
+    .text_field_area{
+        justify-content: flex-start;
+    }
+}
+}
+
+
 @media (min-width: 768px) {
+  .hero_banner{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 20rem;
+  }
+
+  .nav_links{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 4vw, 5rem);
+  }   
+}
+
+
+/* 12. DESKTOP (>1024px)
+   ======================================================================
+*/
+
+@media (min-width: 1024px) {
   .container {
     padding: 1.5rem;
   }
 }
 
-/* 12. DESKTOP (>1024px)
-   ======================================================================
-*/
+
 
 

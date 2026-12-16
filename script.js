@@ -25,5 +25,3 @@ if (keyInput) {
 /* 3. Navbar - mobile & desktop flex
    ======================================================================
 */
-
-document.querySelector('.nav_links').style.display = 'none';
