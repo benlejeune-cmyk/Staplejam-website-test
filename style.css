@@ -406,9 +406,7 @@ body{
 }
 
 .partners_image img{
-    width: 0rem;
-    margin-left: 0rem;
-    margin-right: 0rem;
+    width: 5rem;
     height: auto;
 }
 
