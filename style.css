@@ -590,6 +590,10 @@ body{
     overflow-x: auto
     }
 
+    .services_blob{
+        height: 300px;
+    }
+
     .portfolio_images img {
     object-fit: cover;
     width: 12rem; 
